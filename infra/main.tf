@@ -11,7 +11,7 @@ resource "docker_image" "nginx" {
   name = "nginx:1.28-alpine"
 }
 resource "docker_container" "web" {
-  name  = "web"
+    name  = "web"
   image = docker_image.nginx.image_id
   ports {
     internal = 80
